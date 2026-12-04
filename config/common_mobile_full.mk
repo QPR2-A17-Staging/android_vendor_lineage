@@ -27,8 +27,7 @@ endif
 
 # Extra cmdline tools
 PRODUCT_PACKAGES += \
-    unrar \
-    zstd
+    unrar
 
 # Fonts
 PRODUCT_PACKAGES += \
