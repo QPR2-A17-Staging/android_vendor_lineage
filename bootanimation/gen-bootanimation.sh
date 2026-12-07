@@ -47,7 +47,7 @@ fi
 RESOLUTION="$IMAGEWIDTH"x"$IMAGEWIDTH";
 
 for img in $INTERMEDIATES/*/*.png; do
-    convert "$img" -resize $RESOLUTION -colors 256 "$img"
+    $PARAM_MOGRIFY -resize $RESOLUTION -colors 256 "$img" 2>/dev/null || true
 done
 
 echo "$IMAGESCALEWIDTH $IMAGESCALEWIDTH 60" > $INTERMEDIATES/desc.txt;
